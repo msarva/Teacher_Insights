@@ -83,22 +83,8 @@ To install Teacher Insights, follow these steps:
 
 *Caption: Plotting students' attentiveness over time for data-driven insights.*
 
-## Contributing
 
-We welcome contributions from the community to enhance and improve Teacher Insights. If you'd like to contribute, please follow our [contribution guidelines](CONTRIBUTING.md).
 
-## License
 
-Teacher Insights is licensed under the MIT License.
 
-## Contact
 
-For any inquiries or feedback, please contact us at [anupammittal1234@gmail.com](mailto:anupammittal1234@gmail.com).
-
-**LinkedIn Profile:** [Anupam Mittal](https://www.linkedin.com/in/anupam-mittal-702534223/)
-
-## Team Members
-
-- **Chhawinder** - [GitHub](https://github.com/chhawinder)
-- **Saloni Aggarwal** - [GitHub](https://github.com/SALONI-AGGARWAL0304)
-- **Swati Aggarwal** - [GitHub](https://github.com/swati1549)
